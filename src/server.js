@@ -13,8 +13,8 @@ import { ensureSeedPassword, publicUser, readDB, writeDB } from "./db.js";
 
 const app = express();
 const port = Number(process.env.PORT || 3000);
-const origin = process.env.CLIENT_ORIGIN || "http://localhost:5173";
-const rpID = process.env.RP_ID || "localhost";
+const origin = process.env.CLIENT_ORIGIN || "https://ui-passkey.vercel.app";
+const rpID = process.env.RP_ID || "ui-passkey.vercel.app";
 const rpName = process.env.RP_NAME || "HR Passkey Demo";
 
 if (!process.env.JWT_SECRET) {

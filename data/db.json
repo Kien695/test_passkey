@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "employeeCode": "EMP001",
+      "name": "Nguyễn Văn A",
+      "passwordHash": "$2b$10$bmBebC9ChWQxNK0UuEYmCOxGmlhB44szPimyzwFB8/Ai/aIkxEVDG",
+      "passkeys": []
+    }
+  ]
+}

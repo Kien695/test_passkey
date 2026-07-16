@@ -21,7 +21,7 @@ if (!process.env.JWT_SECRET) {
   process.env.JWT_SECRET = "dev-only-secret-change-me";
 }
 
-app.use(cors({ origin }));
+app.use(cors());
 app.use(express.json({ limit: "1mb" }));
 
 // Demo only: challenge được giữ trong RAM. Production nên lưu Redis/session store.
@@ -33,6 +33,7 @@ app.get("/api/health", (_req, res) => {
 });
 
 app.post("/api/auth/login", async (req, res) => {
+  console.log("ok");
   const employeeCode = String(req.body.employeeCode || "")
     .trim()
     .toUpperCase();
